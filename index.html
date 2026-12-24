@@ -214,6 +214,7 @@ html[lang=ar] .intro-label,html[lang=ar] .intro-date{font-family:Naskh,serif;let
     <div class="actions">
       <button type="button" class="btn" id="open-rsvp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"></path><path d="m4 7 8 6 8-6"></path></svg><span id="rsvp-btn-label">RSVP</span></button>
       <a class="btn secondary-warm" href="https://maps.app.goo.gl/KGqu3ND8AdPrSVGDA" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span id="map-label">Open venue in Maps</span></a>
+      <a class="btn secondary-warm" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Jewel+Hotel+Talkha&amp;query_place_id=ChIJWycUPQCd9xQRknUKlpSHN38" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v16M9 9h1m4 0h1M9 13h1m4 0h1M10 21v-4h4v4"></path></svg><span id="hotel-label">Nearest hotel: Royal Jewel</span></a>
       <a class="btn secondary" id="download" href="invitation-en.png" download="Ahmed-and-Mariam-Wedding-Invitation.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"></path></svg><span id="download-label">Save invitation picture</span></a>
     </div>
   </section>
@@ -313,6 +314,7 @@ html[lang=ar] .intro-label,html[lang=ar] .intro-date{font-family:Naskh,serif;let
       date: 'Thursday, April 8, 2027 · 6:30 p.m.',
       timezone: 'Egypt local time',
       mapLabel: 'Open venue in Maps',
+      hotelLabel: 'Nearest hotel: Royal Jewel',
       downloadLabel: 'Save invitation picture',
       downloadName: 'Ahmed-and-Mariam-Wedding-Invitation.png',
       musicOn: 'Music',
@@ -354,6 +356,7 @@ html[lang=ar] .intro-label,html[lang=ar] .intro-date{font-family:Naskh,serif;let
       date: 'الخميس، ٨ أبريل ٢٠٢٧ · الساعة ٦:٣٠ مساءً',
       timezone: 'بتوقيت مصر المحلي',
       mapLabel: 'الموقع على الخريطة',
+      hotelLabel: 'أقرب فندق: رويال جويل',
       downloadLabel: 'حفظ صورة الدعوة',
       downloadName: 'Ahmed-and-Mariam-Wedding-Invitation-Arabic.png',
       musicOn: 'الموسيقى',
@@ -406,6 +409,7 @@ html[lang=ar] .intro-label,html[lang=ar] .intro-date{font-family:Naskh,serif;let
   var dateEl = document.getElementById('date');
   var timezoneEl = document.getElementById('timezone');
   var mapLabelEl = document.getElementById('map-label');
+  var hotelLabelEl = document.getElementById('hotel-label');
   var downloadEl = document.getElementById('download');
   var downloadLabelEl = document.getElementById('download-label');
 
@@ -493,6 +497,7 @@ html[lang=ar] .intro-label,html[lang=ar] .intro-date{font-family:Naskh,serif;let
     dateEl.textContent = t.date;
     timezoneEl.textContent = t.timezone;
     mapLabelEl.textContent = t.mapLabel;
+    hotelLabelEl.textContent = t.hotelLabel;
     downloadEl.href = t.posterSrc;
     downloadEl.download = t.downloadName;
     downloadLabelEl.textContent = t.downloadLabel;
